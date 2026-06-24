@@ -1,0 +1,16 @@
+# Conceptos Básicos
+
+## Sistema Operativo
+Es el software principal que administra los recursos del computador y permite ejecutar programas y aplicaciones.
+
+## Node.js
+Es un entorno de ejecución que permite ejecutar código JavaScript fuera del navegador, especialmente para crear servidores y aplicaciones web.
+
+## Aplicación server.js
+Es el archivo principal de la aplicación que contiene el código del servidor y define cómo responder a las solicitudes de los usuarios.
+
+## Puerto
+Es un punto de comunicación que utiliza el servidor para recibir y enviar datos. Por ejemplo, un servidor web puede ejecutarse en el puerto 3000.
+
+## Logs
+Son registros que almacenan información sobre la actividad del sistema y del servidor, incluyendo errores, accesos y eventos importantes.
